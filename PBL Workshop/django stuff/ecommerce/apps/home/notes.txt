@@ -1,0 +1,9 @@
+DJANGO COMMANDS:
+
+    django startproject projectName (To create new django project)
+    python manage.py runserver (To run the server)
+    python manage.py startapp appName appPath
+
+    python manage.py makemigrations (To generate SQL queries for your models)
+    python manage.py migrate (To execute the SQL queries into the database)
+    python manage.py createsuperuser (To create Admin User for Django project)
